@@ -20,6 +20,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Fix Java publishing checkout failing on dubious repository ownership in the build container
 - Fix Java publishing credentials to use the Maven Central token secrets of aem-orchestrator
 
+### Removed
+- Remove non-primary generators
+
 ## 2.1.0 - 2026-10-30
 ### Added
 - Publish Java client swaggeraemosgi4j to Maven Central

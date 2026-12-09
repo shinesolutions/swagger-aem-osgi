@@ -1,1 +1,0 @@
-propertylist,ssl-forward.value,$location,apply,ssl-forward.header,rewrite.absolute.urls,action,post,delete,ssl-forward-cert.header

@@ -1,1 +1,0 @@
-secure,propertylist,$location,standby.readtimeout,apply,standby.autoclean,action,post,mode,primary.host,org.apache.sling.installer.configuration.persist,port,interval,delete,primary.allowed-client-ip-ranges

@@ -1,1 +1,0 @@
-request.log.service.format,propertylist,$location,apply,request.log.service.output,action,post,delete,request.log.service.onentry,request.log.service.outputtype

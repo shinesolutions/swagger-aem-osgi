@@ -1,1 +1,0 @@
-propertylist,auth.uri.suffix,$location,apply,action,osgi.http.whiteboard.context.select,post,auth.sudo.parameter,auth.http,sling.auth.requirements,auth.annonymous,sling.auth.anonymous.password,osgi.http.whiteboard.listener,auth.http.realm,sling.auth.anonymous.user,delete,auth.sudo.cookie
