@@ -1,1 +1,0 @@
-queue.retries,queue.retrydelay,propertylist,$location,apply,action,post,queue.maxparallel,delete,queue.priority

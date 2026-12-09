@@ -1,1 +1,0 @@
-triggers.target,serviceName,apply,post,transportSecretProvider.target,packageImporter.endpoints,passiveQueues,priorityQueues,retry.strategy,log.level,title,delete,name,queue.processing.enabled,propertylist,$location,http.conn.timeout,retry.attempts,action,packageBuilder.target,async.delivery,allowed.roots,queue.provider,enabled,requestAuthorizationStrategy.target,details

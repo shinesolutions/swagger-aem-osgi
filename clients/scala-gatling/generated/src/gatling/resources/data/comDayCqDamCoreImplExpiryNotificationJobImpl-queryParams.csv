@@ -1,1 +1,0 @@
-propertylist,cq.dam.expiry.notification.scheduler.period.rule,$location,cq.dam.expiry.notification.url.protocol,apply,cq.dam.expiry.notification.scheduler.timebased.rule,prior_notification_seconds,action,post,asset_expired_limit,send_email,delete,cq.dam.expiry.notification.scheduler.istimebased

@@ -85,7 +85,7 @@ endef
 # Base targets
 
 # CI target to be executed by CI/CD tool
-ci: clean deps init-spec generate-primary build-javascript build-python build-ruby test-javascript test-python test-ruby generate doc
+ci: clean deps init-spec generate-primary build-javascript build-python build-ruby test-javascript test-python test-ruby doc
 
 # All target as an alias for CI target
 all: ci

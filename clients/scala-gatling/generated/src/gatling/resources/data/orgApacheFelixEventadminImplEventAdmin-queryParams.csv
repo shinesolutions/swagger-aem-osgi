@@ -1,1 +1,0 @@
-propertylist,$location,org.apache.felix.eventadmin.IgnoreTimeout,apply,action,post,delete,org.apache.felix.eventadmin.AsyncToSyncThreadRatio,org.apache.felix.eventadmin.RequireTopic,org.apache.felix.eventadmin.Timeout,org.apache.felix.eventadmin.IgnoreTopic,org.apache.felix.eventadmin.ThreadPoolSize

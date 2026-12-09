@@ -1,1 +1,0 @@
-queue.retrydelay,propertylist,$location,apply,queue.threadPoolSize,service.ranking,action,post,queue.keepJobs,queue.topics,queue.retries,queue.maxparallel,delete,queue.type,queue.priority,queue.name,queue.preferRunOnCreationInstance

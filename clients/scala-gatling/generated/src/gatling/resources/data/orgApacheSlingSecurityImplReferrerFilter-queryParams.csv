@@ -1,1 +1,0 @@
-allow.hosts.regexp,propertylist,$location,allow.empty,allow.hosts,apply,action,post,delete,filter.methods,exclude.agents.regexp
